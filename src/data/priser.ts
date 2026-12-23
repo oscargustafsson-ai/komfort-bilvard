@@ -27,6 +27,8 @@ export type Tjanstpris = {
   tillagg: Tillagg[];
   /** Går att välja på /boka. */
   bokningsbar: boolean;
+  /** Priset beror inte på bilens skick, så /boka visar inte meningen om bilens skick (batch 14d). */
+  fastPris?: boolean;
 };
 
 const TVATT_TILLAGG: Tillagg[] = [
@@ -108,6 +110,7 @@ export const tjanstpriser: Tjanstpris[] = [
     pris: 1995,
     tillagg: [],
     bokningsbar: true,
+    fastPris: true,
   },
   {
     id: "invandig-rekond",
@@ -201,6 +204,7 @@ export const tjanstpriser: Tjanstpris[] = [
     pris: 399,
     tillagg: [{ id: "falgtvatt", label: "Fälgarna spolas av och rengörs", pris: 300 }],
     bokningsbar: true,
+    fastPris: true,
   },
   {
     id: "dackhotell",
@@ -208,6 +212,7 @@ export const tjanstpriser: Tjanstpris[] = [
     pris: 995,
     tillagg: [],
     bokningsbar: true,
+    fastPris: true,
   },
 ];
 

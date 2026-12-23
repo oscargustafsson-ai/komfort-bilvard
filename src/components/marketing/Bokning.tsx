@@ -137,7 +137,7 @@ export default function Bokning() {
           <p className="text-white text-xl font-bold tracking-tight">
             Uppskattat pris: {pris === null ? "-" : `${kr(pris)} kr`}
           </p>
-          <p className="text-white/40 text-sm mt-2">Slutpriset kan påverkas av bilens skick. Du betalar via Zettle.</p>
+          <p className="text-white/40 text-sm mt-2">{t?.fastPris ? "Du betalar via Zettle." : "Slutpriset kan påverkas av bilens skick. Du betalar via Zettle."}</p>
         </div>
       </div>
 

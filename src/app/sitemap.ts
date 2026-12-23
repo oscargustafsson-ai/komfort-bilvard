@@ -11,6 +11,10 @@ import { site } from "@/lib/site";
  */
 const STANDARD_DATUM = "2026-10-17";
 const senastAndrad: Record<string, string> = {
+  // Batch 14d (2026-12-23): fast pris på /boka, fler val i formuläret på /kontakt och metan på /omraden (R1).
+  "/omraden": "2026-12-23",
+  "/boka": "2026-12-23",
+  "/kontakt": "2026-12-23",
   // Batch 14c (2026-12-15): Däckbyte, Däckhotell, Bilvård för taxi och Bilvård för biluthyrning, däcken på /priser och /boka, Säljklar-fotnoten och R1-R6.
   "/tjanster/dackbyte": "2026-12-15",
   "/tjanster/dackhotell": "2026-12-15",
@@ -19,7 +23,6 @@ const senastAndrad: Record<string, string> = {
   "/tjanster": "2026-12-15",
   "/tjanster/foretag": "2026-12-15",
   "/priser": "2026-12-15",
-  "/boka": "2026-12-15",
   "/tjanster/rekonditionering/infor-bilforsaljning": "2026-12-15",
   // Batch 14b (2026-12-12): motortvätt utan tvätt, Säljklar, gratis hämtning, milen tur och retur och företagens hämtning (R1-R29).
   "/tjanster/biltvatt/motortvatt": "2026-12-12",
@@ -46,8 +49,6 @@ const senastAndrad: Record<string, string> = {
   // Batch 13b (2026-11-27): startsidans title enligt SOP:en (R1).
   // Batch 13 (2026-11-21): Kumla och Hallsberg, områdeslistan, hubben och rättelserna R2-R5; lördag 10-16 i texten (R6-R9) och knapparna på företagsundersidorna.
   "/omraden/kumla": "2026-11-21",
-  "/kontakt": "2026-11-21",
-  "/omraden": "2026-11-21",
   "/omraden/mosas": "2026-11-21",
   "/om-oss": "2026-11-21",
   "/vanliga-fragor": "2026-11-21",

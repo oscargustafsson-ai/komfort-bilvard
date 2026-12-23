@@ -24,9 +24,9 @@ export type Omrade = {
 
 /** Hubben /omraden. Batch 01, sida 2/5. */
 export const omradenHubb = {
-  // Batch 08, R1 (title), batch 11, R1 (meta)
+  // Batch 08, R1 (title), batch 14d, R1 (meta)
   title: "Bilvård i Örebros stadsdelar | Från Hovsta i norr till Mosås i söder",
-  meta: "Vi tar emot bilar från hela Örebro. Se vägen till KOM-fort Bilvård från tjugofyra stadsdelar och orter, från Hovsta i norr till Mosås i söder, eller låt oss hämta bilen.",
+  meta: "Vi tar emot bilar från hela Örebro, Kumla och Hallsberg. Se vägen till KOM-fort Bilvård från tjugosex stadsdelar och orter, eller låt oss hämta bilen.",
   h1: "Bilvård i Örebros stadsdelar",
   intro:
     "Vår lokal ligger på Lindtorpsvägen 10 i Södra Lindhult, i södra Örebro nära E20. Därifrån når vi hela staden: från vissa stadsdelar har du oss runt hörnet, från andra är det en kvart med bil via Västerleden. Bilen får samma noggranna behandling oavsett var du bor, och all tvätt görs för hand. Alla behandlingar görs i vår lokal, med professionella produkter, oavsett om bilen ska tvättas eller få ett keramiskt lackskydd. Här har vi samlat stadsdelarna vi servar, med vägen till oss och lite om varje område. Hittar du inte din stadsdel tar vi gärna emot bilen ändå.",
